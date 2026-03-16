@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Советы путешественникам</string>
+    <string name="day_format">День %d</string>
+    <string name="tip_image_desc">Иллюстрация совета</string>
+
+    <!-- Заголовки советов -->
+    <string name="pack_light">Собирайтесь легко</string>
+    <string name="learn_phrases">Учите местные фразы</string>
+    <string name="important_docs">Важные документы</string>
+    <string name="local_sim">Местная SIM-карта</string>
+    <string name="offline_maps">Офлайн карты</string>
+    <string name="power_bank">Внешний аккумулятор</string>
+    <string name="med_kit">Аптечка</string>
+    <string name="local_cash">Наличные деньги</string>
+    <string name="travel_insurance">Страховка</string>
+    <string name="comfortable_shoes">Удобная обувь</string>
+    <string name="local_cuisine">Местная кухня</string>
+    <string name="weather_check">Проверьте погоду</string>
+    <string name="hotel_address">Адрес отеля</string>
+    <string name="copy_docs">Копии документов</string>
+    <string name="local_etiquette">Местный этикет</string>
+    <string name="public_transport">Общественный транспорт</string>
+    <string name="photo_tips">Советы по фото</string>
+    <string name="safety_first">Безопасность прежде всего</string>
+    <string name="local_apps">Местные приложения</string>
+    <string name="tipping_culture">Культура чаевых</string>
+    <string name="stay_hydrated">Пейте воду</string>
+    <string name="flexible_itinerary">Гибкий план</string>
+    <string name="learn_history">Изучите историю</string>
+    <string name="souvenirs">Выбирайте сувениры</string>
+    <string name="early_booking">Раннее бронирование</string>
+    <string name="local_guides">Местные гиды</string>
+    <string name="packing_cubes">Органайзеры для вещей</string>
+    <string name="reusable_bottle">Многоразовая бутылка</string>
+    <string name="emergency_numbers">Экстренные номера</string>
+    <string name="enjoy_moment">Наслаждайтесь моментом</string>
+
+    <!-- Краткие описания -->
+    <string name="pack_light_short">Сворачивайте одежду в рулоны</string>
+    <string name="learn_phrases_short">Выучите основные приветствия</string>
+    <string name="important_docs_short">Храните паспорт в безопасности</string>
+    <string name="local_sim_short">Дешёвый интернет в поездке</string>
+    <string name="offline_maps_short">Навигация без интернета</string>
+    <string name="power_bank_short">Телефон всегда заряжен</string>
+    <string name="med_kit_short">Основные лекарства с собой</string>
+    <string name="local_cash_short">Не везде принимают карты</string>
+    <string name="travel_insurance_short">Защитите себя и бюджет</string>
+    <string name="comfortable_shoes_short">Вам предстоит много ходить</string>
+    <string name="local_cuisine_short">Попробуйте аутентичные блюда</string>
+    <string name="weather_check_short">Узнайте прогноз заранее</string>
+    <string name="hotel_address_short">Запишите на местном языке</string>
+    <string name="copy_docs_short">Сфотографируйте документы</string>
+    <string name="local_etiquette_short">Уважайте местные традиции</string>
+    <string name="public_transport_short">Экономно и интересно</string>
+    <string name="photo_tips_short">Лучший свет на рассвете</string>
+    <string name="safety_first_short">Доверяйте интуиции</string>
+    <string name="local_apps_short">Такси, карты, доставка еды</string>
+    <string name="tipping_culture_short">Узнайте про чаевые</string>
+    <string name="stay_hydrated_short">Особенно в жарких странах</string>
+    <string name="flexible_itinerary_short">Оставьте место для спонтанности</string>
+    <string name="learn_history_short">Понимайте, что видите</string>
+    <string name="souvenirs_short">Покупайте с умом</string>
+    <string name="early_booking_short">Лучшие цены заранее</string>
+    <string name="local_guides_short">Узнайте секретные места</string>
+    <string name="packing_cubes_short">Порядок в чемодане</string>
+    <string name="reusable_bottle_short">Заботьтесь об экологии</string>
+    <string name="emergency_numbers_short">Полиция, скорая, посольство</string>
+    <string name="enjoy_moment_short">Не только фотографируйте</string>
+
+    <!-- Полные описания (для детального экрана) -->
+    <string name="pack_light_long">Сворачивайте одежду в рулоны вместо того, чтобы складывать - это экономит место и предотвращает появление складок. Выбирайте универсальные вещи, которые можно комбинировать. Помните, забытое всегда можно купить на месте!</string>
+    <string name="learn_phrases_long">Выучите основные фразы: \"здравствуйте\", \"спасибо\", \"пожалуйста\", \"где находится...\". Местные жители ценят такие усилия, и это поможет вам увидеть настоящую жизнь страны.</string>
+    <string name="important_docs_long">Храните паспорт, визу и важные документы в водонепроницаемом чехле. Сделайте цифровые копии и сохраните их в облаке и отправьте себе на почту.</string>
+    <string name="local_sim_long">Покупка местной SIM-карты по прибытии обычно намного дешевле международного роуминга. У вас будет интернет для карт, переводчиков и связи с родными.</string>
+    <string name="offline_maps_long">Скачайте офлайн-карты Google Maps или Maps.me для мест, которые планируете посетить. Это позволит ориентироваться без интернета, что особенно полезно в отдаленных районах.</string>
+    <string name="power_bank_long">Внешний аккумулятор необходим для долгих дней экскурсий. Вы будете использовать телефон для фото, карт и переводов, что быстро разряжает батарею.</string>
+    <string name="med_kit_long">Возьмите небольшую аптечку: обезболивающие, пластыри, антисептик и личные лекарства. Лучше иметь и не нуждаться, чем нуждаться и не иметь.</string>
+    <string name="local_cash_long">Хотя карты принимают во многих местах, маленькие магазины, рынки и такси часто предпочитают наличные. Имейте немного местной валюты на первый день.</string>
+    <string name="travel_insurance_long">Никогда не путешествуйте без страховки. Она покрывает медицинские расходы, отмену поездки, потерю багажа и дает спокойствие.</string>
+    <string name="comfortable_shoes_long">Вы, скорее всего, будете проходить 10-20 км в день во время экскурсий. Инвестируйте в удобную, разношенную обувь, чтобы избежать мозолей и наслаждаться поездкой.</string>
+    <string name="local_cuisine_long">Не бойтесь пробовать местную еду в небольших кафе, где обедают местные жители. Часто там самые аутентичные и вкусные блюда по разумным ценам.</string>
+    <string name="weather_check_long">Проверьте прогноз погоды перед поездкой и возьмите соответствующую одежду. Погода может быть непредсказуемой, даже в известных курортах.</string>
+    <string name="hotel_address_long">Всегда имейте при себе визитку отеля или адрес, написанный на местном языке. Это поможет таксисту или прохожим объяснить, куда вам нужно вернуться.</string>
+    <string name="copy_docs_long">Сделайте фотографии паспорта, визы, билетов и страховки. Храните их в телефоне и отправьте себе на почту. Это значительно упростит их восстановление в случае потери.</string>
+    <string name="local_etiquette_long">Изучите основные правила поведения: можно ли фотографировать людей, как одеваться в храмах, принято ли давать чаевые. Это поможет избежать неловких ситуаций.</string>
+    <string name="public_transport_long">Общественный транспорт не только экономит деньги, но и позволяет увидеть повседневную жизнь местных жителей. Изучите маршруты заранее.</string>
+    <string name="photo_tips_long">Лучшее время для фото - \"золотой час\" (час после рассвета и перед закатом). В это время свет мягкий и создает красивые тени.</string>
+    <string name="safety_first_long">Доверяйте своей интуиции. Если место или ситуация кажутся подозрительными, уходите. Держите ценности в разных местах и будьте бдительны в туристических районах.</string>
+    <string name="local_apps_long">Установите местные приложения для такси (например, Uber, Gett, местные аналоги), доставки еды и карт. Это часто удобнее и дешевле.</string>
+    <string name="tipping_culture_long">В разных странах разные традиции чаевых. Где-то они включены в счет, где-то ожидаются, а где-то могут обидеть официанта. Узнайте заранее.</string>
+    <string name="stay_hydrated_long">В путешествиях легко забыть пить воду, особенно если вы увлечены экскурсиями. Носите с собой бутылку воды и пополняйте ее в течение дня.</string>
+    <string name="flexible_itinerary_long">Иметь план - хорошо, но оставьте место для спонтанных открытий. Иногда самые лучшие впечатления случаются не по плану.</string>
+    <string name="learn_history_long">Прочитайте немного об истории и культуре места перед поездкой. Это сделает экскурсии намного интереснее и глубже.</string>
+    <string name="souvenirs_long">Покупайте сувениры, которые имеют смысл и не займут много места. Избегайте массовых поделок - ищите работы местных мастеров.</string>
+    <string name="early_booking_long">Билеты и жилье лучше бронировать заранее, особенно в высокий сезон. Это не только дешевле, но и дает больше выбора.</string>
+    <string name="local_guides_long">Местные гиды могут показать места, о которых не пишут в путеводителях, и рассказать увлекательные истории. Иногда стоит потратиться на индивидуальную экскурсию.</string>
+    <string name="packing_cubes_long">Органайзеры для багажа помогают разделить вещи по категориям и быстро находить нужное. Это особенно удобно, если вы часто меняете отели.</string>
+    <string name="reusable_bottle_long">Многоразовая бутылка для воды экономит деньги и помогает заботиться об экологии. Во многих отелях есть бесплатная вода для наполнения бутылок.</string>
+    <string name="emergency_numbers_long">Сохраните в телефон номера экстренных служб страны пребывания: полиция, скорая, пожарные, а также номер посольства вашей страны.</string>
+    <string name="enjoy_moment_long">Не проводите всю поездку, глядя в телефон или камеру. Иногда просто остановитесь и насладитесь моментом, видом, атмосферой. Это запомнится на всю жизнь.</string>
+</resources>
