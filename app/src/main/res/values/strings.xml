@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Travel Tips</string>
+    <string name="day_format">Day %d</string>
+    <string name="tip_image_desc">Tip illustration</string>
+
+    <!-- Tip titles (30 шт) -->
+    <string name="pack_light">Pack Light</string>
+    <string name="learn_phrases">Learn Local Phrases</string>
+    <string name="important_docs">Important Documents</string>
+    <string name="local_sim">Get Local SIM</string>
+    <string name="offline_maps">Download Offline Maps</string>
+    <string name="power_bank">Bring Power Bank</string>
+    <string name="med_kit">First Aid Kit</string>
+    <string name="local_cash">Carry Local Cash</string>
+    <string name="travel_insurance">Travel Insurance</string>
+    <string name="comfortable_shoes">Comfortable Shoes</string>
+    <string name="local_cuisine">Try Local Cuisine</string>
+    <string name="weather_check">Check Weather</string>
+    <string name="hotel_address">Save Hotel Address</string>
+    <string name="copy_docs">Copy Documents</string>
+    <string name="local_etiquette">Respect Local Etiquette</string>
+    <string name="public_transport">Use Public Transport</string>
+    <string name="photo_tips">Photo Tips</string>
+    <string name="safety_first">Safety First</string>
+    <string name="local_apps">Download Local Apps</string>
+    <string name="tipping_culture">Know Tipping Culture</string>
+    <string name="stay_hydrated">Stay Hydrated</string>
+    <string name="flexible_itinerary">Flexible Itinerary</string>
+    <string name="learn_history">Learn History</string>
+    <string name="souvenirs">Choose Souvenirs Wisely</string>
+    <string name="early_booking">Book Early</string>
+    <string name="local_guides">Hire Local Guides</string>
+    <string name="packing_cubes">Use Packing Cubes</string>
+    <string name="reusable_bottle">Bring Reusable Bottle</string>
+    <string name="emergency_numbers">Save Emergency Numbers</string>
+    <string name="enjoy_moment">Enjoy the Moment</string>
+
+    <!-- Short descriptions (30 шт) -->
+    <string name="pack_light_short">Roll clothes to save space</string>
+    <string name="learn_phrases_short">Learn basic greetings</string>
+    <string name="important_docs_short">Keep passport safe</string>
+    <string name="local_sim_short">Cheaper internet access</string>
+    <string name="offline_maps_short">Navigate without internet</string>
+    <string name="power_bank_short">Never run out of battery</string>
+    <string name="med_kit_short">Basic medicines</string>
+    <string name="local_cash_short">Not all places accept cards</string>
+    <string name="travel_insurance_short">Protect yourself</string>
+    <string name="comfortable_shoes_short">You\'ll walk a lot</string>
+    <string name="local_cuisine_short">Taste authentic food</string>
+    <string name="weather_check_short">Pack accordingly</string>
+    <string name="hotel_address_short">Written in local language</string>
+    <string name="copy_docs_short">Digital copies help</string>
+    <string name="local_etiquette_short">Avoid cultural mistakes</string>
+    <string name="public_transport_short">Save money, meet locals</string>
+    <string name="photo_tips_short">Golden hour is best</string>
+    <string name="safety_first_short">Trust your instincts</string>
+    <string name="local_apps_short">Uber, maps, food delivery</string>
+    <string name="tipping_culture_short">Avoid awkward situations</string>
+    <string name="stay_hydrated_short">Especially in warm climates</string>
+    <string name="flexible_itinerary_short">Leave room for spontaneity</string>
+    <string name="learn_history_short">Understand what you see</string>
+    <string name="souvenirs_short">Meaningful, not bulky</string>
+    <string name="early_booking_short">Better prices</string>
+    <string name="local_guides_short">Insider knowledge</string>
+    <string name="packing_cubes_short">Organize your luggage</string>
+    <string name="reusable_bottle_short">Eco-friendly</string>
+    <string name="emergency_numbers_short">Police, ambulance, embassy</string>
+    <string name="enjoy_moment_short">Don\'t just photograph</string>
+
+    <!-- Long descriptions (30 шт) -->
+    <string name="pack_light_long">Roll your clothes instead of folding to save space and prevent wrinkles. Choose versatile items that can be mixed.</string>
+    <string name="learn_phrases_long">Learn basic phrases like \"hello\", \"thank you\", \"please\". Locals appreciate the effort and it opens doors.</string>
+    <string name="important_docs_long">Keep passport and documents in a secure pouch. Make digital copies stored in the cloud.</string>
+    <string name="local_sim_long">Buy a local SIM upon arrival. It\'s cheaper than roaming and gives you internet for maps and translations.</string>
+    <string name="offline_maps_long">Download offline maps before you go. Navigate without using data, helpful in remote areas.</string>
+    <string name="power_bank_long">Essential for long days of sightseeing. Your phone will be used for photos, maps, and translations.</string>
+    <string name="med_kit_long">Pack basics: pain relievers, plasters, antiseptic cream, and personal medications.</string>
+    <string name="local_cash_long">Many small shops and markets prefer cash. Have local currency for your first day.</string>
+    <string name="travel_insurance_long">Never travel without insurance. Covers medical emergencies, cancellations, lost luggage.</string>
+    <string name="comfortable_shoes_long">You\'ll walk 10-20 km daily. Invest in broken-in shoes to avoid blisters.</string>
+    <string name="local_cuisine_long">Try local food where locals eat. Often the most authentic and delicious experience.</string>
+    <string name="weather_check_long">Check forecast before packing. Weather can be unpredictable even in popular resorts.</string>
+    <string name="hotel_address_long">Have hotel address written in local language. Helps taxi drivers and passersby.</string>
+    <string name="copy_docs_long">Take photos of passport, visa, tickets. Email them to yourself for easy recovery if lost.</string>
+    <string name="local_etiquette_long">Learn basic customs: photography rules, dress codes, tipping. Avoid awkward situations.</string>
+    <string name="public_transport_long">Saves money and shows you local life. Research routes beforehand.</string>
+    <string name="photo_tips_long">Golden hour (sunrise/sunset) gives the best light for photos. Soft and beautiful.</string>
+    <string name="safety_first_long">Trust your instincts. Keep valuables in different places. Stay aware in tourist areas.</string>
+    <string name="local_apps_long">Install local taxi, map, and food delivery apps. Often cheaper and more convenient.</string>
+    <string name="tipping_culture_long">Tipping customs vary by country. Research to avoid awkwardness.</string>
+    <string name="stay_hydrated_long">Easy to forget to drink water when excited. Carry a bottle and refill.</string>
+    <string name="flexible_itinerary_long">Have a plan but leave room for spontaneity. Best memories often unplanned.</string>
+    <string name="learn_history_long">Read about history and culture before going. Makes sightseeing more meaningful.</string>
+    <string name="souvenirs_long">Buy meaningful souvenirs, not mass-produced items. Look for local crafts.</string>
+    <string name="early_booking_long">Book flights and accommodation early. Better prices and more choices.</string>
+    <string name="local_guides_long">Local guides show hidden gems and share fascinating stories worth the cost.</string>
+    <string name="packing_cubes_long">Organize luggage by category. Find things quickly, especially when changing hotels.</string>
+    <string name="reusable_bottle_long">Save money and help environment. Many hotels have free water for refills.</string>
+    <string name="emergency_numbers_long">Save local emergency numbers: police, ambulance, and your embassy.</string>
+    <string name="enjoy_moment_long">Don\'t spend whole trip looking through phone. Stop and enjoy the moment.</string>
+</resources>

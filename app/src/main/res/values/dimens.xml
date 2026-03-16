@@ -1,0 +1,17 @@
+<resources>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+
+    <dimen name="margin_tiny">4dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">12dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+
+    <dimen name="image_size">64dp</dimen>
+    <dimen name="detail_image_height">200dp</dimen>
+    <dimen name="detail_image_height_small">150dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="line_spacing">4dp</dimen>
+</resources>
